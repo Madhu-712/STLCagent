@@ -1,0 +1,2 @@
+defect_id,test_id,req_id,severity,priority,environment,steps_to_reproduce,expected_vs_actual,status
+DEF-001,TC-002,REQ-002,High,P1,Staging / QA v1.4.0,1. Request password reset. 2. Wait past TTL. 3. Open reset link.,Expected: Reject expired token immediately. Actual: Token accepted past expiry window.,Open
