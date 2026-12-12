@@ -1,0 +1,5 @@
+req_id,title,priority,test_type,status
+REQ-001,User login with valid credentials and MFA check,High,Functional / API,Tested
+REQ-002,Password reset link expiration and invalid token handling,High,Security / Negative,Tested
+REQ-003,Account lockout after consecutive failed login attempts,Medium,Boundary / Security,Tested
+REQ-004,Session timeout and token refresh after idle period,Medium,Functional / Integration,Planned
