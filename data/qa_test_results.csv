@@ -1,0 +1,5 @@
+execution_id,test_id,run_date,status,actual_result,notes
+EXEC-101,TC-001,2026-12-12,Pass,Redirected to dashboard with valid session.,Verified on QA build v1.4.0
+EXEC-102,TC-002,2026-12-12,Fail,Expired token still allowed password reset page load.,Logged defect DEF-001
+EXEC-103,TC-003,2026-12-12,Pass,Account locked on 5th attempt and blocked 6th.,Cooldown verified at 15 mins
+EXEC-104,TC-004,2026-12-12,Skipped,Blocked by environment clock mock setup.,Pending test environment config
